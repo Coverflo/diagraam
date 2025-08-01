@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Diagraam – Programme des Journées SFMP 2025</title>
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="site-title">Programme des Journées SFMP 2025</h1>
+        <p class="site-subtitle">Conférence de médecine périnatale – 15 au 17 octobre 2025 à Rennes</p>
+      </div>
+    </header>
+    <main class="container">
+      <!-- Search and filter controls -->
+      <div class="controls">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Rechercher un événement..."
+          aria-label="Recherche"
+        />
+        <select id="dayFilter" aria-label="Filtrer par jour">
+          <option value="all">Tous les jours</option>
+          <option value="2025-10-15">Mercredi 15 octobre</option>
+          <option value="2025-10-16">Jeudi 16 octobre</option>
+          <option value="2025-10-17">Vendredi 17 octobre</option>
+        </select>
+      </div>
+      <!-- Event sections will be injected here -->
+      <div id="eventsContainer"></div>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <p>Diagraam – prototype d’application web pour la Société Française de Médecine Périnatale.</p>
+      </div>
+    </footer>
+    <!-- Application script -->
+    <script src="/js/app.js"></script>
+  </body>
+</html>

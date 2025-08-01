@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "date": "2025-10-15",
+    "day": "Mercredi",
+    "start_time": "09:30",
+    "end_time": "10:30",
+    "title": "Accueil des participants",
+    "location": "Couvent des Jacobins",
+    "description": "Accueil des participants au congrès."
+  },
+  {
+    "id": 2,
+    "date": "2025-10-15",
+    "day": "Mercredi",
+    "start_time": "10:30",
+    "end_time": "12:00",
+    "title": "Atelier 1 : Communication, entretien motivationnel et hésitation vaccinale",
+    "location": "Salle 1",
+    "description": "Atelier animé par Patrick Pladys et Matthieu Revest. Il aborde les aspects de communication dans le cadre de l’hésitation vaccinale qui en anténatal concerne les vaccinations contre la grippe, la coqueluche et le virus respiratoire syncitial et en post‑natal l’initiation du programme vaccinal. L’atelier est structuré avec une introduction sur les vaccins concernés suivie d’échanges autour de situations rencontrées par les participants. Il se conclut par une introduction à l’entretien motivationnel pour favoriser l’adhésion aux politiques vaccinales."
+  },
+  {
+    "id": 3,
+    "date": "2025-10-15",
+    "day": "Mercredi",
+    "start_time": "10:30",
+    "end_time": "12:00",
+    "title": "Atelier 2 : Soins de développement – Programme NBO (Newborn Behavioral Observations)",
+    "location": "Salle 2",
+    "description": "Programme NBO (Newborn Behavioral Observations) animé par Isabelle Olivard et Jean‑Michel Roue."
+  },
+  {
+    "id": 4,
+    "date": "2025-10-15",
+    "day": "Mercredi",
+    "start_time": "10:30",
+    "end_time": "12:00",
+    "title": "Atelier 3 : Sensibilisation des familles à la santé‑environnement",
+    "location": "Salle 3",
+    "description": "Atelier animé par Marie‑Christine Capdelacarrere Henon, Marie Le Guen, Clémence Mielle et Cécile Ory. Il propose une sensibilisation ludique à la santé environnementale pendant les 1 000 premiers jours de la vie : air intérieur, alimentation, produits ménagers et cosmétiques."
+  },
+  {
+    "id": 5,
+    "date": "2025-10-15",
+    "day": "Mercredi",
+    "start_time": "10:30",
+    "end_time": "11:30",
+    "title": "Réunion du Bureau de la SFMP",
+    "location": "Salle 4",
+    "description": "Réunion du Bureau de la Société Française de Médecine Périnatale."
+  },
+  {
+    "id": 6,
+    "date": "2025-10-15",
+    "day": "Mercredi",
+    "start_time": "11:30",
+    "end_time": "14:30",
+    "title": "Conseil d’Administration de la SFMP",
+    "location": "Salle 4",
+    "description": "Réunion du Conseil d’Administration de la SFMP."
+  },
+  {
+    "id": 7,
+    "date": "2025-10-15",
+    "day": "Mercredi",
+    "start_time": "12:00",
+    "end_time": "13:00",
+    "title": "Déjeuner libre",
+    "location": "Espace restauration",
+    "description": "Pause déjeuner libre pour l’ensemble des participants."
+  },
+  {
+    "id": 8,
+    "date": "2025-10-15",
+    "day": "Mercredi",
+    "start_time": "13:00",
+    "end_time": "14:30",
+    "title": "Atelier 4 : Approche physiopathologique du RCF",
+    "location": "Salle 1",
+    "description": "Atelier animé par Maela Le Lous et Blanche Graesslin. Il présente les bases physiopathologiques de la tolérance fœtale pendant le travail, l’interprétation du rythme cardiaque fœtal (RCF) et l’identification des principaux types d’hypoxie fœtale (chronique, aiguë, subaiguë et évolutive compensée ou décompensée)."
+  },
+  {
+    "id": 9,
+    "date": "2025-10-15",
+    "day": "Mercredi",
+    "start_time": "13:00",
+    "end_time": "14:30",
+    "title": "Atelier 5 : Encéphalopathie anoxoischémique",
+    "location": "Salle 2",
+    "description": "Atelier animé par François Anouilh et Stéphanie Malexieux‑Evrard. Il porte sur l’identification et l’anticipation des situations d’anoxo‑ischémie périnatale ainsi que la prise en charge d’un nouveau‑né suspect d’encéphalopathie anoxoischémique grâce à des cas cliniques."
+  },
+  {
+    "id": 10,
+    "date": "2025-10-15",
+    "day": "Mercredi",
+    "start_time": "13:00",
+    "end_time": "14:30",
+    "title": "Atelier 6 : Sensibilisation des familles à la santé‑environnement (2e session)",
+    "location": "Salle 3",
+    "description": "Seconde session de l’atelier de sensibilisation à la santé‑environnement animé par Marie‑Christine Capdelacarrere Henon, Marie Le Guen, Clémence Mielle et Cécile Ory."
+  },
+  {
+    "id": 11,
+    "date": "2025-10-15",
+    "day": "Mercredi",
+    "start_time": "14:45",
+    "end_time": "15:00",
+    "title": "Bienvenue à Rennes !",
+    "location": "Salle plénière",
+    "description": "Cérémonie d’ouverture et mots de bienvenue des organisateurs."
+  },
+  {
+    "id": 12,
+    "date": "2025-10-15",
+    "day": "Mercredi",
+    "start_time": "15:00",
+    "end_time": "17:30",
+    "title": "Table Ronde 1 : Expositions chimiques périnatales",
+    "location": "Salle plénière",
+    "description": "Table ronde sur les expositions chimiques périnatales : effets sur la santé et actions de réduction des expositions. Modérateurs : Ronan Garlantézec et Cécile Chevrier. Interventions d’Isabelle Enderle, Florence Rouget, Rémi Béranger, Ronan Garlantézec, Léa Tréhoret et Anne Vidy."
+  },
+  {
+    "id": 13,
+    "date": "2025-10-15",
+    "day": "Mercredi",
+    "start_time": "16:00",
+    "end_time": "16:30",
+    "title": "Pause – échanges avec les partenaires",
+    "location": "Espace partenaires",
+    "description": "Pause café et échanges avec les partenaires du congrès."
+  },
+  {
+    "id": 14,
+    "date": "2025-10-15",
+    "day": "Mercredi",
+    "start_time": "15:00",
+    "end_time": "17:30",
+    "title": "Session FFRSP : L’accouchement extrahospitalier",
+    "location": "Salle 1",
+    "description": "Session de la Fédération Française des Réseaux de Santé en Périnatalité dédiée à l’accouchement extrahospitalier et à l’intérêt d’un registre national."
+  },
+  {
+    "id": 15,
+    "date": "2025-10-15",
+    "day": "Mercredi",
+    "start_time": "17:30",
+    "end_time": "18:15",
+    "title": "Conférence d’actualité : La parentalité en milieu carcéral",
+    "location": "Salle plénière",
+    "description": "Conférence sur la parentalité en milieu carcéral avec le retour d’expérience du centre de détention de Rennes, présentée par Karine Savouré."
+  },
+  {
+    "id": 16,
+    "date": "2025-10-15",
+    "day": "Mercredi",
+    "start_time": "19:00",
+    "end_time": "20:00",
+    "title": "La Foulée SFMP – course ou marche (5 km)",
+    "location": "Rennes – parcours extérieur",
+    "description": "Course ou marche de 5 kilomètres organisée en fin de journée."
+  },
+  {
+    "id": 17,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "07:30",
+    "end_time": "08:30",
+    "title": "Accueil des participants",
+    "location": "Couvent des Jacobins",
+    "description": "Accueil des participants au début de la deuxième journée."
+  },
+  {
+    "id": 18,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "08:00",
+    "end_time": "18:00",
+    "title": "Espace Posters – session ouverte",
+    "location": "Espace Posters",
+    "description": "Ouverture de l’espace posters de 8h à 18h."
+  },
+  {
+    "id": 19,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "08:30",
+    "end_time": "10:30",
+    "title": "Table Ronde 2 : Cardiopathies congénitales en périnatalité – Naître & être mère",
+    "location": "Salle plénière",
+    "description": "Table ronde consacrée aux cardiopathies congénitales : embryogénèse, parcours de soins du diagnostic anténatal à la prise en charge pédiatrique, diagnostic postnatal et risques pendant la grossesse et le postpartum. Modérateurs : Michel Dreyfus, Cyril Flamant et Gaëlle Marguin."
+  },
+  {
+    "id": 20,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "08:30",
+    "end_time": "10:30",
+    "title": "Session GEGA : Grossesse et addiction au Tramadol",
+    "location": "Salle 1",
+    "description": "Session GEGA portant sur la grossesse et l’addiction au Tramadol."
+  },
+  {
+    "id": 21,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "08:30",
+    "end_time": "10:30",
+    "title": "Session CARO : L’hypnose en périnatalité",
+    "location": "Salle 2",
+    "description": "Session CARO dédiée à l’hypnose en périnatalité."
+  },
+  {
+    "id": 22,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "10:30",
+    "end_time": "11:00",
+    "title": "Pause – échanges avec les partenaires",
+    "location": "Espace partenaires",
+    "description": "Pause et échanges avec les partenaires du congrès."
+  },
+  {
+    "id": 23,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "11:00",
+    "end_time": "11:40",
+    "title": "Question d’actualité : Nouvelle loi de bioéthique",
+    "location": "Salle plénière",
+    "description": "Session question d’actualité modérée par Philine de Vries, Camille Le Ray et Emmanuelle Motte‑Signoret. Présentation de Claire Bouvattier et Laurence Brunet sur les conséquences de la nouvelle loi de bioéthique pour les enfants avec variations du développement génital."
+  },
+  {
+    "id": 24,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "11:40",
+    "end_time": "11:50",
+    "title": "Hommage à Dominique Astruc",
+    "location": "Salle plénière",
+    "description": "Hommage rendu à Dominique Astruc."
+  },
+  {
+    "id": 25,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "11:50",
+    "end_time": "12:50",
+    "title": "Controverse : Faut‑il abandonner la pratique du forceps ?",
+    "location": "Salle plénière",
+    "description": "Controverse sur l’utilisation du forceps modérée par Silvia Iacobelli et Anne Rousseau, avec Olivier Morel (pour) et Aude Girault (contre)."
+  },
+  {
+    "id": 26,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "12:40",
+    "end_time": "14:30",
+    "title": "Déjeuner libre",
+    "location": "Espace restauration",
+    "description": "Pause déjeuner libre pour l’ensemble des participants."
+  },
+  {
+    "id": 27,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "12:45",
+    "end_time": "14:00",
+    "title": "Session Posters commentés 1",
+    "location": "Espace Posters",
+    "description": "Première session de posters commentés, animée par un jury."
+  },
+  {
+    "id": 28,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "12:50",
+    "end_time": "13:35",
+    "title": "Assemblée Générale de la SFMP",
+    "location": "Salle plénière",
+    "description": "Assemblée générale de la SFMP."
+  },
+  {
+    "id": 29,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "title": "Symposium BIOGEN",
+    "location": "Salle 1",
+    "description": "Symposium organisé par BIOGEN."
+  },
+  {
+    "id": 30,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "title": "Symposium PFIZER",
+    "location": "Salle 2",
+    "description": "Symposium organisé par PFIZER."
+  },
+  {
+    "id": 31,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "title": "Symposium SANOFI",
+    "location": "Salle 3",
+    "description": "Symposium organisé par SANOFI."
+  },
+  {
+    "id": 32,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "14:30",
+    "end_time": "16:30",
+    "title": "Communications libres – Accouchement 1",
+    "location": "Salle plénière",
+    "description": "Session de communications libres consacrée à l’accouchement (1ère partie)."
+  },
+  {
+    "id": 33,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "14:30",
+    "end_time": "16:30",
+    "title": "Communications libres – Néonatalogie 1",
+    "location": "Salle 1",
+    "description": "Session de communications libres consacrée à la néonatalogie (1ère partie)."
+  },
+  {
+    "id": 34,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "14:30",
+    "end_time": "16:30",
+    "title": "Communications libres – Santé Maternelle 1",
+    "location": "Salle 2",
+    "description": "Session de communications libres consacrée à la santé maternelle (1ère partie)."
+  },
+  {
+    "id": 35,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "16:30",
+    "end_time": "17:00",
+    "title": "Pause – échanges avec les partenaires",
+    "location": "Espace partenaires",
+    "description": "Pause et échanges avec les partenaires du congrès."
+  },
+  {
+    "id": 36,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "16:30",
+    "end_time": "17:45",
+    "title": "Session Posters commentés 2",
+    "location": "Espace Posters",
+    "description": "Deuxième session de posters commentés."
+  },
+  {
+    "id": 37,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "17:00",
+    "end_time": "17:45",
+    "title": "Bourses et Prix d’Honneur SFMP",
+    "location": "Salle plénière",
+    "description": "Remise des bourses et prix d’honneur de la SFMP."
+  },
+  {
+    "id": 38,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "17:45",
+    "end_time": "18:15",
+    "title": "SFMP 180s",
+    "location": "Salle plénière",
+    "description": "Présentations rapides de projets ou études (180 secondes)."
+  },
+  {
+    "id": 39,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "17:00",
+    "end_time": "18:30",
+    "title": "Session OREPE : Pré‑Éclampsie",
+    "location": "Salle 1",
+    "description": "Session OREPE consacrée à la pré‑éclampsie."
+  },
+  {
+    "id": 40,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "17:00",
+    "end_time": "19:00",
+    "title": "Session SFPP : Prémices de l’attachement",
+    "location": "Salle 2",
+    "description": "Session SFPP sur les prémices de l’attachement."
+  },
+  {
+    "id": 41,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "18:15",
+    "end_time": "19:30",
+    "title": "Résultats marquants d’études françaises",
+    "location": "Salle plénière",
+    "description": "Présentation des résultats marquants d’études françaises."
+  },
+  {
+    "id": 42,
+    "date": "2025-10-16",
+    "day": "Jeudi",
+    "start_time": "20:30",
+    "end_time": "23:00",
+    "title": "Soirée du Congrès",
+    "location": "Lieu à confirmer",
+    "description": "Soirée festive du congrès."
+  },
+  {
+    "id": 43,
+    "date": "2025-10-17",
+    "day": "Vendredi",
+    "start_time": "08:00",
+    "end_time": "08:30",
+    "title": "Accueil des participants",
+    "location": "Couvent des Jacobins",
+    "description": "Accueil des participants pour la troisième journée."
+  },
+  {
+    "id": 44,
+    "date": "2025-10-17",
+    "day": "Vendredi",
+    "start_time": "08:30",
+    "end_time": "10:30",
+    "title": "Communications libres – Accouchement 2",
+    "location": "Salle plénière",
+    "description": "Session de communications libres consacrée à l’accouchement (2e partie)."
+  },
+  {
+    "id": 45,
+    "date": "2025-10-17",
+    "day": "Vendredi",
+    "start_time": "08:30",
+    "end_time": "10:30",
+    "title": "Communications libres – Néonatalogie 2",
+    "location": "Salle 1",
+    "description": "Session de communications libres consacrée à la néonatalogie (2e partie)."
+  },
+  {
+    "id": 46,
+    "date": "2025-10-17",
+    "day": "Vendredi",
+    "start_time": "08:30",
+    "end_time": "10:30",
+    "title": "Communications libres – Santé Maternelle 2",
+    "location": "Salle 2",
+    "description": "Session de communications libres consacrée à la santé maternelle (2e partie)."
+  },
+  {
+    "id": 47,
+    "date": "2025-10-17",
+    "day": "Vendredi",
+    "start_time": "08:30",
+    "end_time": "13:45",
+    "title": "Session Posters non commentés",
+    "location": "Espace Posters",
+    "description": "Session de posters non commentés ouverte en continu."
+  },
+  {
+    "id": 48,
+    "date": "2025-10-17",
+    "day": "Vendredi",
+    "start_time": "10:30",
+    "end_time": "11:30",
+    "title": "Pause Brunch",
+    "location": "Espace restauration",
+    "description": "Pause brunch pour les participants."
+  },
+  {
+    "id": 49,
+    "date": "2025-10-17",
+    "day": "Vendredi",
+    "start_time": "11:30",
+    "end_time": "13:30",
+    "title": "Table Ronde 3 : Retard de croissance intra‑utérin",
+    "location": "Salle plénière",
+    "description": "Table ronde consacrée au retard de croissance intra‑utérin."
+  },
+  {
+    "id": 50,
+    "date": "2025-10-17",
+    "day": "Vendredi",
+    "start_time": "13:30",
+    "end_time": "13:45",
+    "title": "Remise des prix Communications libres & Posters",
+    "location": "Salle plénière",
+    "description": "Remise des prix pour les communications libres et les posters."
+  }
+]
